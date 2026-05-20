@@ -1,0 +1,17 @@
+# Binaries
+bin/
+dist/
+release/
+/port-goblin
+/port-goblin.exe
+
+# Go build/test output
+*.test
+coverage.out
+.gocache/
+
+# Local editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
